@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "chrome-devtools": {
+      "command": "/Users/mahicg/.local/node/bin/npx",
+      "args": [
+        "chrome-devtools-mcp@latest"
+      ],
+      "env": {
+        "PATH": "/Users/mahicg/.local/node/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+      },
+      "disabled": true,
+      "autoApprove": []
+    }
+  }
+}

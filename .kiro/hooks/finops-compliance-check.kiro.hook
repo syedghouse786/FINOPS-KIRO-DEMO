@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "name": "Compliance Guardrail Reminder",
+  "description": "After the agent completes any task, remind it to check whether any actions recommended in the output trigger compliance thresholds (credit memos, write-offs, escalations) per the finops-compliance-approvals.md steering file, and flag them clearly.",
+  "version": "1",
+  "when": {
+    "type": "agentStop"
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Review the response you just provided. If any recommended actions involve credit memos, write-offs, refunds, collections referrals, or legal escalation, verify the approval thresholds from finops-compliance-approvals.md are stated. If a threshold was missed, append a compliance reminder with the required approver and documentation. If no compliance-sensitive actions were recommended, do nothing."
+  }
+}

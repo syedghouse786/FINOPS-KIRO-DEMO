@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "name": "FinOps Data Quality Check",
+  "description": "When AP or AR CSV files are saved, the agent automatically scans for data quality issues like negative balances, Amount_Paid exceeding Amount, missing required fields, or status mismatches.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [
+      "**/finops_*.csv"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "A FinOps CSV file was just edited. Scan the modified file for data quality issues: (1) Any row where Amount_Paid_USD > Amount_USD, (2) Any negative Balance_Due_USD, (3) Status = 'Paid' but Balance_Due > 0, (4) Status = 'Overdue' but Days_Overdue = 0, (5) Missing Invoice_ID or Customer/Vendor name. Report findings in a brief summary table. If no issues found, confirm the data is clean."
+  }
+}

@@ -1,0 +1,31 @@
+Invoice_ID,Vendor_Name,Vendor_ID,Invoice_Date,Due_Date,Amount_USD,Amount_Paid_USD,Balance_Due_USD,Status,Payment_Terms,Days_Until_Due,Category,Cost_Center,Approver,PO_Number,Notes
+AP-2025-001,Amazon Web Services,VND-201,2025-01-05,2025-02-04,34200.00,34200.00,0.00,Paid,Net 30,0,Cloud Infrastructure,Engineering,Mike Torres,PO-8801,Monthly compute costs - paid on time
+AP-2025-002,Salesforce Inc,VND-202,2025-01-10,2025-02-09,78000.00,78000.00,0.00,Paid,Net 30,0,SaaS Licenses,Sales,Rachel Adams,PO-8802,Annual CRM license renewal
+AP-2025-003,WeWork Co,VND-203,2025-01-15,2025-02-14,22500.00,22500.00,0.00,Paid,Net 30,0,Facilities,Operations,Mike Torres,PO-8803,Q1 office lease - NYC
+AP-2025-004,Deloitte Consulting,VND-204,2025-02-01,2025-03-03,145000.00,145000.00,0.00,Paid,Net 30,0,Professional Services,Finance,Sandra Lee,PO-8804,SOX compliance audit
+AP-2025-005,Datadog Inc,VND-205,2025-02-10,2025-03-12,18900.00,18900.00,0.00,Paid,Net 30,0,SaaS Licenses,Engineering,Mike Torres,PO-8805,Monitoring platform - monthly
+AP-2025-006,FedEx Corporation,VND-206,2025-02-15,2025-03-02,4300.00,4300.00,0.00,Paid,Net 15,0,Shipping & Logistics,Operations,Rachel Adams,PO-8806,February shipments
+AP-2025-007,Gartner Inc,VND-207,2025-03-01,2025-03-31,62000.00,62000.00,0.00,Paid,Net 30,0,Research & Advisory,Strategy,Sandra Lee,PO-8807,Annual research subscription
+AP-2025-008,Iron Mountain,VND-208,2025-03-05,2025-04-04,8700.00,8700.00,0.00,Paid,Net 30,0,Storage & Archival,Operations,Mike Torres,PO-8808,Document storage - Q1
+AP-2025-009,Okta Inc,VND-209,2025-03-10,2025-04-09,27500.00,27500.00,0.00,Paid,Net 30,0,SaaS Licenses,IT Security,Mike Torres,PO-8809,Identity management platform
+AP-2025-010,Kforce Staffing,VND-210,2025-03-15,2025-04-14,93000.00,93000.00,0.00,Paid,Net 30,0,Contract Labor,Engineering,Rachel Adams,PO-8810,March contractor invoices
+AP-2025-011,Amazon Web Services,VND-201,2025-04-05,2025-05-05,41800.00,41800.00,0.00,Paid,Net 30,0,Cloud Infrastructure,Engineering,Mike Torres,PO-8811,Monthly compute - usage spike due to migration
+AP-2025-012,JLL Property Mgmt,VND-211,2025-04-10,2025-05-10,35000.00,35000.00,0.00,Paid,Net 30,0,Facilities,Operations,Sandra Lee,PO-8812,Building maintenance - Q1 true-up
+AP-2025-013,Snowflake Inc,VND-212,2025-04-15,2025-05-15,56000.00,0.00,56000.00,Overdue,Net 30,-27,Cloud Infrastructure,Data Team,Mike Torres,PO-8813,Data warehouse - invoice stuck in approval queue
+AP-2025-014,Kforce Staffing,VND-210,2025-04-20,2025-05-20,87500.00,0.00,87500.00,Overdue,Net 30,-22,Contract Labor,Engineering,Rachel Adams,PO-8814,April contractor invoices - PO mismatch flagged
+AP-2025-015,Salesforce Inc,VND-202,2025-04-25,2025-05-25,78000.00,0.00,78000.00,Overdue,Net 30,-17,SaaS Licenses,Sales,Rachel Adams,PO-8815,Q2 license renewal - awaiting budget sign-off
+AP-2025-016,Deloitte Consulting,VND-204,2025-05-01,2025-05-31,168000.00,0.00,168000.00,Overdue,Net 30,-11,Professional Services,Finance,Sandra Lee,PO-8816,Phase 2 consulting - deliverables under review
+AP-2025-017,FedEx Corporation,VND-206,2025-05-05,2025-05-20,5100.00,0.00,5100.00,Overdue,Net 15,-22,Shipping & Logistics,Operations,Rachel Adams,PO-8817,May shipments - missed due to approver OOO
+AP-2025-018,Datadog Inc,VND-205,2025-05-10,2025-06-09,19400.00,0.00,19400.00,Overdue,Net 30,-2,SaaS Licenses,Engineering,Mike Torres,PO-8818,Monthly monitoring - just past due
+AP-2025-019,WeWork Co,VND-203,2025-05-15,2025-06-14,22500.00,0.00,22500.00,Current,Net 30,3,Facilities,Operations,Mike Torres,PO-8819,Q2 office lease - NYC
+AP-2025-020,Cloudflare Inc,VND-213,2025-05-18,2025-06-17,14200.00,0.00,14200.00,Current,Net 30,6,Cloud Infrastructure,Engineering,Mike Torres,PO-8820,CDN and security services
+AP-2025-021,HubSpot Inc,VND-214,2025-05-20,2025-06-19,31000.00,0.00,31000.00,Current,Net 30,8,SaaS Licenses,Marketing,Rachel Adams,PO-8821,Marketing automation platform
+AP-2025-022,Kforce Staffing,VND-210,2025-05-22,2025-06-21,91000.00,0.00,91000.00,Current,Net 30,10,Contract Labor,Engineering,Rachel Adams,PO-8822,May contractor invoices
+AP-2025-023,Amazon Web Services,VND-201,2025-05-25,2025-06-24,52300.00,0.00,52300.00,Current,Net 30,13,Cloud Infrastructure,Engineering,Mike Torres,PO-8823,Monthly compute - continued migration workload
+AP-2025-024,Marsh McLennan,VND-215,2025-05-28,2025-06-27,44000.00,0.00,44000.00,Current,Net 30,16,Insurance,Finance,Sandra Lee,PO-8824,D&O insurance renewal
+AP-2025-025,Gartner Inc,VND-207,2025-06-01,2025-07-01,62000.00,0.00,62000.00,Current,Net 30,20,Research & Advisory,Strategy,Sandra Lee,PO-8825,Q3 research subscription
+AP-2025-026,Zoom Communications,VND-216,2025-06-03,2025-07-03,8900.00,0.00,8900.00,Current,Net 30,22,SaaS Licenses,IT,Mike Torres,PO-8826,Video conferencing - monthly
+AP-2025-027,Ernst & Young,VND-217,2025-06-05,2025-07-05,125000.00,0.00,125000.00,Current,Net 30,24,Professional Services,Finance,Sandra Lee,PO-8827,Tax advisory engagement
+AP-2025-028,Rackspace Technology,VND-218,2025-06-08,2025-07-08,33500.00,0.00,33500.00,Current,Net 30,27,Cloud Infrastructure,Engineering,Mike Torres,PO-8828,Managed hosting - legacy systems
+AP-2025-029,DocuSign Inc,VND-219,2025-06-10,2025-07-10,11200.00,0.00,11200.00,Current,Net 30,29,SaaS Licenses,Legal,Sandra Lee,PO-8829,E-signature platform renewal
+AP-2025-030,Snowflake Inc,VND-212,2025-05-15,2025-06-14,56000.00,0.00,56000.00,Current,Net 30,3,Cloud Infrastructure,Data Team,Mike Torres,PO-8830,May data warehouse - prior month still unpaid

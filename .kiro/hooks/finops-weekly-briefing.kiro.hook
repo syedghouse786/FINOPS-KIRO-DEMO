@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "name": "Weekly FinOps Briefing",
+  "description": "When the analyst manually triggers this hook, Kiro generates the weekly AR aging report and AP payment priority queue as a combined executive briefing — the same reports they'd normally run individually, delivered in one click.",
+  "version": "1",
+  "when": {
+    "type": "userTriggered"
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Generate the weekly FinOps executive briefing by reading both FinOps-Files/finops_accounts_receivable.csv and FinOps-Files/finops_accounts_payable.csv. Produce: (1) AR Aging summary table with bucket totals and flags, (2) Top 3 overdue AR risks with recommended actions, (3) AP Payment Priority queue (top 5 invoices to pay this week), (4) Key metrics: DSO, Collection Rate, Total Overdue AR, Total Overdue AP. Use the Weekly Standup format from steering."
+  }
+}

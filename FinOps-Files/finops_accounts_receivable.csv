@@ -1,0 +1,31 @@
+Invoice_ID,Customer_Name,Customer_ID,Invoice_Date,Due_Date,Amount_USD,Amount_Paid_USD,Balance_Due_USD,Status,Payment_Terms,Days_Overdue,Customer_Tier,Region,Sales_Rep,Notes
+INV-2025-001,Acme Corp,CUST-101,2025-01-15,2025-02-14,45000.00,45000.00,0.00,Paid,Net 30,0,Enterprise,US-East,Sarah Chen,Paid on time
+INV-2025-002,GlobalTech Solutions,CUST-102,2025-01-20,2025-02-19,128500.00,128500.00,0.00,Paid,Net 30,0,Enterprise,US-West,James Park,Paid 5 days early
+INV-2025-003,Pinnacle Industries,CUST-103,2025-02-01,2025-03-03,67200.00,67200.00,0.00,Paid,Net 30,0,Mid-Market,EMEA,Laura Martinez,Paid on time
+INV-2025-004,NovaStar Inc,CUST-104,2025-02-10,2025-03-12,23400.00,0.00,23400.00,Overdue,Net 30,91,Mid-Market,US-East,Sarah Chen,Multiple reminders sent - no response
+INV-2025-005,CloudBridge Ltd,CUST-105,2025-02-15,2025-03-17,195000.00,100000.00,95000.00,Partial,Net 30,86,Enterprise,APAC,David Kim,Partial payment received; remainder disputed
+INV-2025-006,Meridian Health Systems,CUST-106,2025-03-01,2025-03-31,87600.00,87600.00,0.00,Paid,Net 30,0,Enterprise,US-East,Sarah Chen,Paid on time
+INV-2025-007,TechForward LLC,CUST-107,2025-03-05,2025-04-04,34500.00,0.00,34500.00,Overdue,Net 30,68,SMB,US-West,James Park,Customer claims invoice not received
+INV-2025-008,Summit Financial Group,CUST-108,2025-03-10,2025-04-09,210000.00,210000.00,0.00,Paid,Net 30,0,Enterprise,US-East,Laura Martinez,Paid via wire transfer
+INV-2025-009,DataPulse Analytics,CUST-109,2025-03-15,2025-04-14,56800.00,0.00,56800.00,Overdue,Net 30,58,Mid-Market,EMEA,David Kim,Awaiting PO approval from customer
+INV-2025-010,Velocity Dynamics,CUST-110,2025-03-20,2025-04-19,41200.00,41200.00,0.00,Paid,Net 30,0,SMB,US-East,Sarah Chen,Paid 2 days late - no penalty
+INV-2025-011,Horizon Media Partners,CUST-111,2025-04-01,2025-05-01,152000.00,0.00,152000.00,Overdue,Net 30,41,Enterprise,US-West,James Park,Disputed - claims service not delivered
+INV-2025-012,Arctic Solutions,CUST-112,2025-04-05,2025-05-05,29800.00,0.00,29800.00,Overdue,Net 30,37,SMB,APAC,David Kim,First reminder sent 05/15
+INV-2025-013,BlueRock Enterprises,CUST-113,2025-04-10,2025-05-10,74500.00,50000.00,24500.00,Partial,Net 30,32,Mid-Market,US-East,Sarah Chen,Customer paying in installments
+INV-2025-014,Quantum Retail Co,CUST-114,2025-04-15,2025-05-15,118000.00,0.00,118000.00,Overdue,Net 30,27,Enterprise,EMEA,Laura Martinez,Budget hold - expects to pay by end of June
+INV-2025-015,FreshFields Organics,CUST-115,2025-04-20,2025-05-20,18500.00,0.00,18500.00,Overdue,Net 30,22,SMB,US-West,James Park,Left voicemail - awaiting callback
+INV-2025-016,Apex Manufacturing,CUST-116,2025-04-25,2025-05-25,93000.00,93000.00,0.00,Paid,Net 30,0,Enterprise,US-East,Sarah Chen,Paid on time
+INV-2025-017,CyberNest Security,CUST-117,2025-05-01,2025-05-31,67000.00,0.00,67000.00,Overdue,Net 30,11,Mid-Market,US-West,James Park,Invoice acknowledged - payment processing
+INV-2025-018,Stellar Logistics,CUST-118,2025-05-05,2025-06-04,43200.00,0.00,43200.00,Overdue,Net 30,7,Mid-Market,APAC,David Kim,New customer - first invoice
+INV-2025-019,Redwood Analytics,CUST-119,2025-05-10,2025-06-09,285000.00,0.00,285000.00,Overdue,Net 30,2,Enterprise,US-East,Laura Martinez,Large deal - payment expected this week
+INV-2025-020,Ironclad Defense Systems,CUST-120,2025-05-15,2025-06-14,156000.00,0.00,156000.00,Current,Net 30,0,Enterprise,US-East,Sarah Chen,Not yet due
+INV-2025-021,Mosaic Creative Agency,CUST-121,2025-05-18,2025-06-17,22000.00,0.00,22000.00,Current,Net 30,0,SMB,EMEA,David Kim,Not yet due
+INV-2025-022,PeakPoint Ventures,CUST-122,2025-05-20,2025-06-19,64500.00,0.00,64500.00,Current,Net 30,0,Mid-Market,US-West,James Park,Not yet due
+INV-2025-023,Trident Systems,CUST-123,2025-05-25,2025-06-24,108000.00,0.00,108000.00,Current,Net 30,0,Enterprise,APAC,David Kim,Not yet due
+INV-2025-024,OceanView Hospitality,CUST-124,2025-06-01,2025-07-01,37500.00,0.00,37500.00,Current,Net 30,0,SMB,US-East,Laura Martinez,Not yet due
+INV-2025-025,NovaStar Inc,CUST-104,2025-04-01,2025-05-01,31000.00,0.00,31000.00,Overdue,Net 30,41,Mid-Market,US-East,Sarah Chen,Second invoice also unpaid - escalation needed
+INV-2025-026,CloudBridge Ltd,CUST-105,2025-05-01,2025-05-31,85000.00,0.00,85000.00,Overdue,Net 30,11,Enterprise,APAC,David Kim,New invoice while prior balance still outstanding
+INV-2025-027,Pinnacle Industries,CUST-103,2025-05-10,2025-06-09,52000.00,52000.00,0.00,Paid,Net 30,0,Mid-Market,EMEA,Laura Martinez,Paid on time - reliable customer
+INV-2025-028,Acme Corp,CUST-101,2025-05-15,2025-06-14,62000.00,0.00,62000.00,Current,Net 30,0,Enterprise,US-East,Sarah Chen,Not yet due
+INV-2025-029,GlobalTech Solutions,CUST-102,2025-05-20,2025-06-19,145000.00,0.00,145000.00,Current,Net 30,0,Enterprise,US-West,James Park,Not yet due
+INV-2025-030,Horizon Media Partners,CUST-111,2025-03-15,2025-04-14,88000.00,88000.00,0.00,Paid,Net 30,0,Enterprise,US-West,James Park,Paid after dispute resolved on earlier invoice
